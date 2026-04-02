@@ -16,7 +16,17 @@ This is a CRUD (Create, Read, Update, Delete) application built using CodeIgnite
 - Bootstrap
 
 ## 📸 Screenshots
-(Add your screenshots here)
+1.signup page
+signup_page.png
+
+2.login page
+login_page.png
+
+3.dashboard page
+dashboard_page.png
+
+4.update page
+update_page.png 
 
 ## ▶️ How to Run
 1. Download the project
